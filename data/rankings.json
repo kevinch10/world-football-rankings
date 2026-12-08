@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:00:36+00:00",
+ "generatedAt": "2026-12-08T01:07:12+00:00",
  "official": {
   "pubDate": "2026-07-20T10:00:00+00:00",
   "nextPubDate": null,
@@ -14096,7 +14096,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14121,73 +14121,7 @@
    "fifaId": "5hdboepfp2fss944v5ki4bk0k"
   },
   {
-   "kickoff": "2027-01-08T00:00:00Z",
-   "date": "2027-01-08",
-   "home": "UZB",
-   "away": "JOR",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Jeddah",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.557,
-   "prediction": {
-    "home": {
-     "win": 15.49,
-     "draw": -2.01,
-     "loss": -19.51
-    },
-    "away": {
-     "loss": -15.49,
-     "draw": 2.01,
-     "win": 19.51
-    }
-   },
-   "homeName": "Uzbekistan",
-   "awayName": "Jordan",
-   "fifaId": "camvqx2r4ijswuksd7r1qtzbo"
-  },
-  {
-   "kickoff": "2027-01-08T00:00:00Z",
-   "date": "2027-01-08",
-   "home": "KUW",
-   "away": "OMA",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Riyadh",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.327,
-   "prediction": {
-    "home": {
-     "win": 23.55,
-     "draw": 6.05,
-     "loss": -11.45
-    },
-    "away": {
-     "loss": -23.55,
-     "draw": -6.05,
-     "win": 11.45
-    }
-   },
-   "homeName": "Kuwait",
-   "awayName": "Oman",
-   "fifaId": "5hkzqh7g4ad4dngz7273wt79w"
-  },
-  {
-   "kickoff": "2027-01-08T00:00:00Z",
+   "kickoff": "2027-01-08T10:30:00Z",
    "date": "2027-01-08",
    "home": "BHR",
    "away": "PRK",
@@ -14195,7 +14129,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14220,37 +14154,70 @@
    "fifaId": "caevpwpavrg591agu4u0szitw"
   },
   {
-   "kickoff": "2027-01-09T00:00:00Z",
-   "date": "2027-01-09",
-   "home": "IRN",
-   "away": "CHN",
+   "kickoff": "2027-01-08T13:30:00Z",
+   "date": "2027-01-08",
+   "home": "KUW",
+   "away": "OMA",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
    "source": "FIFA",
    "importance": 35,
    "knockout": false,
-   "expectedHome": 0.794,
+   "expectedHome": 0.327,
    "prediction": {
     "home": {
-     "win": 7.2,
-     "draw": -10.3,
-     "loss": -27.8
+     "win": 23.55,
+     "draw": 6.05,
+     "loss": -11.45
     },
     "away": {
-     "loss": -7.2,
-     "draw": 10.3,
-     "win": 27.8
+     "loss": -23.55,
+     "draw": -6.05,
+     "win": 11.45
     }
    },
-   "homeName": "IR Iran",
-   "awayName": "China PR",
-   "fifaId": "42ofywo3qz9vdo1oqig5src44"
+   "homeName": "Kuwait",
+   "awayName": "Oman",
+   "fifaId": "5hkzqh7g4ad4dngz7273wt79w"
+  },
+  {
+   "kickoff": "2027-01-08T16:30:00Z",
+   "date": "2027-01-08",
+   "home": "UZB",
+   "away": "JOR",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Jeddah",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.557,
+   "prediction": {
+    "home": {
+     "win": 15.49,
+     "draw": -2.01,
+     "loss": -19.51
+    },
+    "away": {
+     "loss": -15.49,
+     "draw": 2.01,
+     "win": 19.51
+    }
+   },
+   "homeName": "Uzbekistan",
+   "awayName": "Jordan",
+   "fifaId": "camvqx2r4ijswuksd7r1qtzbo"
   },
   {
    "kickoff": "2027-01-09T00:00:00Z",
@@ -14261,7 +14228,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "al-Khobar (Khobar)",
@@ -14286,7 +14253,40 @@
    "fifaId": "aex49p849g5bb1z02xn4n9wyc"
   },
   {
-   "kickoff": "2027-01-09T00:00:00Z",
+   "kickoff": "2027-01-09T13:30:00Z",
+   "date": "2027-01-09",
+   "home": "IRN",
+   "away": "CHN",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Riyadh",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.794,
+   "prediction": {
+    "home": {
+     "win": 7.2,
+     "draw": -10.3,
+     "loss": -27.8
+    },
+    "away": {
+     "loss": -7.2,
+     "draw": 10.3,
+     "win": 27.8
+    }
+   },
+   "homeName": "IR Iran",
+   "awayName": "China PR",
+   "fifaId": "42ofywo3qz9vdo1oqig5src44"
+  },
+  {
+   "kickoff": "2027-01-09T16:30:00Z",
    "date": "2027-01-09",
    "home": "SYR",
    "away": "KGZ",
@@ -14294,7 +14294,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14319,7 +14319,7 @@
    "fifaId": "42x3m11dlv4hmu9crcsmcy904"
   },
   {
-   "kickoff": "2027-01-10T00:00:00Z",
+   "kickoff": "2027-01-10T10:30:00Z",
    "date": "2027-01-10",
    "home": "KOR",
    "away": "YEM",
@@ -14327,7 +14327,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -14352,7 +14352,7 @@
    "fifaId": "18wnjx00e4uh1ia3e03vodj4k"
   },
   {
-   "kickoff": "2027-01-10T00:00:00Z",
+   "kickoff": "2027-01-10T13:30:00Z",
    "date": "2027-01-10",
    "home": "TJK",
    "away": "IRQ",
@@ -14360,7 +14360,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14393,7 +14393,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -14426,7 +14426,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14451,7 +14451,7 @@
    "fifaId": "d5ny0x4cj2jm55mld6qsuywb8"
   },
   {
-   "kickoff": "2027-01-11T00:00:00Z",
+   "kickoff": "2027-01-11T13:30:00Z",
    "date": "2027-01-11",
    "home": "UAE",
    "away": "VIE",
@@ -14459,7 +14459,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14492,7 +14492,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14525,7 +14525,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14550,7 +14550,7 @@
    "fifaId": "cauqr8vux8i6vgdyo27wf9p1w"
   },
   {
-   "kickoff": "2027-01-12T00:00:00Z",
+   "kickoff": "2027-01-12T10:30:00Z",
    "date": "2027-01-12",
    "home": "PLE",
    "away": "KUW",
@@ -14558,10 +14558,10 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
-   "city": "al-Khobar (Khobar)",
+   "city": "Al-Khobar",
    "source": "FIFA",
    "importance": 35,
    "knockout": false,
@@ -14583,40 +14583,7 @@
    "fifaId": "5i04knx6esf7dwtk37b3k6sk4"
   },
   {
-   "kickoff": "2027-01-13T00:00:00Z",
-   "date": "2027-01-13",
-   "home": "KGZ",
-   "away": "IRN",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Riyadh",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.183,
-   "prediction": {
-    "home": {
-     "win": 28.6,
-     "draw": 11.1,
-     "loss": -6.4
-    },
-    "away": {
-     "loss": -28.6,
-     "draw": -11.1,
-     "win": 6.4
-    }
-   },
-   "homeName": "Kyrgyz Republic",
-   "awayName": "IR Iran",
-   "fifaId": "435hn54795441vayakqi1p9n8"
-  },
-  {
-   "kickoff": "2027-01-13T00:00:00Z",
+   "kickoff": "2027-01-13T13:30:00Z",
    "date": "2027-01-13",
    "home": "JOR",
    "away": "BHR",
@@ -14624,7 +14591,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -14649,6 +14616,39 @@
    "fifaId": "cb2nrvdfem4pzg5e3xxdxad5g"
   },
   {
+   "kickoff": "2027-01-13T16:30:00Z",
+   "date": "2027-01-13",
+   "home": "KGZ",
+   "away": "IRN",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Riyadh",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.183,
+   "prediction": {
+    "home": {
+     "win": 28.6,
+     "draw": 11.1,
+     "loss": -6.4
+    },
+    "away": {
+     "loss": -28.6,
+     "draw": -11.1,
+     "win": 6.4
+    }
+   },
+   "homeName": "Kyrgyz Republic",
+   "awayName": "IR Iran",
+   "fifaId": "435hn54795441vayakqi1p9n8"
+  },
+  {
    "kickoff": "2027-01-14T00:00:00Z",
    "date": "2027-01-14",
    "home": "IRQ",
@@ -14657,7 +14657,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14684,46 +14684,13 @@
   {
    "kickoff": "2027-01-14T00:00:00Z",
    "date": "2027-01-14",
-   "home": "CHN",
-   "away": "SYR",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Jeddah",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.477,
-   "prediction": {
-    "home": {
-     "win": 18.29,
-     "draw": 0.79,
-     "loss": -16.71
-    },
-    "away": {
-     "loss": -18.29,
-     "draw": -0.79,
-     "win": 16.71
-    }
-   },
-   "homeName": "China PR",
-   "awayName": "Syria",
-   "fifaId": "43dy1a6wxq2ez6r54ploh8mqc"
-  },
-  {
-   "kickoff": "2027-01-14T00:00:00Z",
-   "date": "2027-01-14",
    "home": "SGP",
    "away": "TJK",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14748,6 +14715,39 @@
    "fifaId": "afm81j3401iyi504vh6sgphqs"
   },
   {
+   "kickoff": "2027-01-14T13:30:00Z",
+   "date": "2027-01-14",
+   "home": "CHN",
+   "away": "SYR",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Jeddah",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.477,
+   "prediction": {
+    "home": {
+     "win": 18.29,
+     "draw": 0.79,
+     "loss": -16.71
+    },
+    "away": {
+     "loss": -18.29,
+     "draw": -0.79,
+     "win": 16.71
+    }
+   },
+   "homeName": "China PR",
+   "awayName": "Syria",
+   "fifaId": "43dy1a6wxq2ez6r54ploh8mqc"
+  },
+  {
    "kickoff": "2027-01-15T00:00:00Z",
    "date": "2027-01-15",
    "home": "VIE",
@@ -14756,7 +14756,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14781,7 +14781,7 @@
    "fifaId": "44w2o64l17njllwxgv2swb09g"
   },
   {
-   "kickoff": "2027-01-15T00:00:00Z",
+   "kickoff": "2027-01-15T16:30:00Z",
    "date": "2027-01-15",
    "home": "YEM",
    "away": "UAE",
@@ -14789,7 +14789,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14816,46 +14816,13 @@
   {
    "kickoff": "2027-01-16T00:00:00Z",
    "date": "2027-01-16",
-   "home": "THA",
-   "away": "JPN",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Riyadh",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.163,
-   "prediction": {
-    "home": {
-     "win": 29.3,
-     "draw": 11.8,
-     "loss": -5.7
-    },
-    "away": {
-     "loss": -29.3,
-     "draw": -11.8,
-     "win": 5.7
-    }
-   },
-   "homeName": "Thailand",
-   "awayName": "Japan",
-   "fifaId": "d638d5cxyy03aiua8os0tkro4"
-  },
-  {
-   "kickoff": "2027-01-16T00:00:00Z",
-   "date": "2027-01-16",
    "home": "IDN",
    "away": "QAT",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "al-Khobar (Khobar)",
@@ -14880,6 +14847,39 @@
    "fifaId": "d5vpcwe34b04qjos9d32wz0no"
   },
   {
+   "kickoff": "2027-01-16T10:30:00Z",
+   "date": "2027-01-16",
+   "home": "THA",
+   "away": "JPN",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Riyadh",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.163,
+   "prediction": {
+    "home": {
+     "win": 29.3,
+     "draw": 11.8,
+     "loss": -5.7
+    },
+    "away": {
+     "loss": -29.3,
+     "draw": -11.8,
+     "win": 5.7
+    }
+   },
+   "homeName": "Thailand",
+   "awayName": "Japan",
+   "fifaId": "d638d5cxyy03aiua8os0tkro4"
+  },
+  {
    "kickoff": "2027-01-17T00:00:00Z",
    "date": "2027-01-17",
    "home": "KSA",
@@ -14888,7 +14888,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -14921,7 +14921,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -14946,7 +14946,7 @@
    "fifaId": "cban1ff3z4153306unmh6e0wk"
   },
   {
-   "kickoff": "2027-01-17T00:00:00Z",
+   "kickoff": "2027-01-17T13:30:00Z",
    "date": "2027-01-17",
    "home": "PRK",
    "away": "JOR",
@@ -14954,7 +14954,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -14979,7 +14979,7 @@
    "fifaId": "cbiqbb827o4y7bgakuvhi776c"
   },
   {
-   "kickoff": "2027-01-17T00:00:00Z",
+   "kickoff": "2027-01-17T17:00:00Z",
    "date": "2027-01-17",
    "home": "OMA",
    "away": "PLE",
@@ -14987,7 +14987,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -15014,46 +15014,13 @@
   {
    "kickoff": "2027-01-18T00:00:00Z",
    "date": "2027-01-18",
-   "home": "IRN",
-   "away": "SYR",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Riyadh",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.779,
-   "prediction": {
-    "home": {
-     "win": 7.73,
-     "draw": -9.77,
-     "loss": -27.27
-    },
-    "away": {
-     "loss": -7.73,
-     "draw": 9.77,
-     "win": 27.27
-    }
-   },
-   "homeName": "IR Iran",
-   "awayName": "Syria",
-   "fifaId": "43mcjpb4jovs6hbnyjfjpbi8k"
-  },
-  {
-   "kickoff": "2027-01-18T00:00:00Z",
-   "date": "2027-01-18",
    "home": "KGZ",
    "away": "CHN",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -15078,37 +15045,37 @@
    "fifaId": "43uspxjb32stdxjierhda0hec"
   },
   {
-   "kickoff": "2027-01-19T00:00:00Z",
-   "date": "2027-01-19",
-   "home": "AUS",
-   "away": "TJK",
+   "kickoff": "2027-01-18T13:30:00Z",
+   "date": "2027-01-18",
+   "home": "IRN",
+   "away": "SYR",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
    "source": "FIFA",
    "importance": 35,
    "knockout": false,
-   "expectedHome": 0.797,
+   "expectedHome": 0.779,
    "prediction": {
     "home": {
-     "win": 7.09,
-     "draw": -10.41,
-     "loss": -27.91
+     "win": 7.73,
+     "draw": -9.77,
+     "loss": -27.27
     },
     "away": {
-     "loss": -7.09,
-     "draw": 10.41,
-     "win": 27.91
+     "loss": -7.73,
+     "draw": 9.77,
+     "win": 27.27
     }
    },
-   "homeName": "Australia",
-   "awayName": "Tajikistan",
-   "fifaId": "ag2vsd4i9zggcmuuc83tbmln8"
+   "homeName": "IR Iran",
+   "awayName": "Syria",
+   "fifaId": "43mcjpb4jovs6hbnyjfjpbi8k"
   },
   {
    "kickoff": "2027-01-19T00:00:00Z",
@@ -15119,7 +15086,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "al-Khobar (Khobar)",
@@ -15144,7 +15111,73 @@
    "fifaId": "afulfiligqis21zxxzdqcjod0"
   },
   {
+   "kickoff": "2027-01-19T10:30:00Z",
+   "date": "2027-01-19",
+   "home": "AUS",
+   "away": "TJK",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Riyadh",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.797,
+   "prediction": {
+    "home": {
+     "win": 7.09,
+     "draw": -10.41,
+     "loss": -27.91
+    },
+    "away": {
+     "loss": -7.09,
+     "draw": 10.41,
+     "win": 27.91
+    }
+   },
+   "homeName": "Australia",
+   "awayName": "Tajikistan",
+   "fifaId": "ag2vsd4i9zggcmuuc83tbmln8"
+  },
+  {
    "kickoff": "2027-01-20T00:00:00Z",
+   "date": "2027-01-20",
+   "home": "VIE",
+   "away": "YEM",
+   "homeScore": null,
+   "awayScore": null,
+   "homePens": null,
+   "awayPens": null,
+   "status": 7,
+   "competition": "AFC Asian Cup",
+   "stage": "Group Stage",
+   "city": "Jeddah",
+   "source": "FIFA",
+   "importance": 35,
+   "knockout": false,
+   "expectedHome": 0.66,
+   "prediction": {
+    "home": {
+     "win": 11.91,
+     "draw": -5.59,
+     "loss": -23.09
+    },
+    "away": {
+     "loss": -11.91,
+     "draw": 5.59,
+     "win": 23.09
+    }
+   },
+   "homeName": "Vietnam",
+   "awayName": "Yemen",
+   "fifaId": "6uw7m05n46ibn45g2zyupi784"
+  },
+  {
+   "kickoff": "2027-01-20T10:30:00Z",
    "date": "2027-01-20",
    "home": "JPN",
    "away": "QAT",
@@ -15152,7 +15185,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Riyadh",
@@ -15177,40 +15210,7 @@
    "fifaId": "d6b3z63lhn0qwpyls599ppy50"
   },
   {
-   "kickoff": "2027-01-20T00:00:00Z",
-   "date": "2027-01-20",
-   "home": "KOR",
-   "away": "UAE",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "AFC Asian Cup",
-   "stage": "Group Stage",
-   "city": "Riyadh",
-   "source": "FIFA",
-   "importance": 35,
-   "knockout": false,
-   "expectedHome": 0.667,
-   "prediction": {
-    "home": {
-     "win": 11.67,
-     "draw": -5.83,
-     "loss": -23.33
-    },
-    "away": {
-     "loss": -11.67,
-     "draw": 5.83,
-     "win": 23.33
-    }
-   },
-   "homeName": "Korea Republic",
-   "awayName": "United Arab Emirates",
-   "fifaId": "5x5suw4rz583aojvu9o7nv09g"
-  },
-  {
-   "kickoff": "2027-01-20T00:00:00Z",
+   "kickoff": "2027-01-20T10:30:00Z",
    "date": "2027-01-20",
    "home": "THA",
    "away": "IDN",
@@ -15218,7 +15218,7 @@
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
    "city": "Jeddah",
@@ -15243,37 +15243,37 @@
    "fifaId": "d6j7kmefug85z4z1wjg381i50"
   },
   {
-   "kickoff": "2027-01-20T00:00:00Z",
+   "kickoff": "2027-01-20T13:30:00Z",
    "date": "2027-01-20",
-   "home": "VIE",
-   "away": "YEM",
+   "home": "KOR",
+   "away": "UAE",
    "homeScore": null,
    "awayScore": null,
    "homePens": null,
    "awayPens": null,
-   "status": 1,
+   "status": 7,
    "competition": "AFC Asian Cup",
    "stage": "Group Stage",
-   "city": "Jeddah",
+   "city": "Riyadh",
    "source": "FIFA",
    "importance": 35,
    "knockout": false,
-   "expectedHome": 0.66,
+   "expectedHome": 0.667,
    "prediction": {
     "home": {
-     "win": 11.91,
-     "draw": -5.59,
-     "loss": -23.09
+     "win": 11.67,
+     "draw": -5.83,
+     "loss": -23.33
     },
     "away": {
-     "loss": -11.91,
-     "draw": 5.59,
-     "win": 23.09
+     "loss": -11.67,
+     "draw": 5.83,
+     "win": 23.33
     }
    },
-   "homeName": "Vietnam",
-   "awayName": "Yemen",
-   "fifaId": "6uw7m05n46ibn45g2zyupi784"
+   "homeName": "Korea Republic",
+   "awayName": "United Arab Emirates",
+   "fifaId": "5x5suw4rz583aojvu9o7nv09g"
   },
   {
    "date": "2027-03-24",
