@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:20:10+00:00",
+ "generatedAt": "2026-12-14T06:35:38+00:00",
  "official": {
   "pubDate": "2026-07-20T10:00:00+00:00",
   "nextPubDate": null,
@@ -206,20 +206,6 @@
    "rankChange": 1
   },
   {
-   "id": "43938",
-   "code": "CRO",
-   "name": "Croatia",
-   "confed": "UEFA",
-   "officialRank": 13,
-   "officialPoints": 1723.05,
-   "previousRank": 11,
-   "aliases": [],
-   "liveRank": 15,
-   "livePoints": 1714.22,
-   "pointsChange": -8.83,
-   "rankChange": -2
-  },
-  {
    "id": "43921",
    "code": "USA",
    "name": "USA",
@@ -233,10 +219,24 @@
     "USMNT",
     "United States"
    ],
+   "liveRank": 15,
+   "livePoints": 1714.63,
+   "pointsChange": 24.3,
+   "rankChange": 1
+  },
+  {
+   "id": "43938",
+   "code": "CRO",
+   "name": "Croatia",
+   "confed": "UEFA",
+   "officialRank": 13,
+   "officialPoints": 1723.05,
+   "previousRank": 11,
+   "aliases": [],
    "liveRank": 16,
-   "livePoints": 1713.56,
-   "pointsChange": 23.23,
-   "rankChange": 0
+   "livePoints": 1714.22,
+   "pointsChange": -8.83,
+   "rankChange": -3
   },
   {
    "id": "43819",
@@ -971,8 +971,8 @@
    "previousRank": 71,
    "aliases": [],
    "liveRank": 67,
-   "livePoints": 1376.81,
-   "pointsChange": 18.97,
+   "livePoints": 1375.73,
+   "pointsChange": 17.89,
    "rankChange": 4
   },
   {
@@ -3032,6 +3032,28 @@
   }
  ],
  "results": [
+  {
+   "kickoff": "2026-12-13T20:30:00Z",
+   "date": "2026-12-13",
+   "home": "USA",
+   "away": "JAM",
+   "homeScore": 4,
+   "awayScore": 0,
+   "homePens": null,
+   "awayPens": null,
+   "status": 0,
+   "competition": "Friendlies",
+   "stage": "Friendlies 1",
+   "city": "Fort Lauderdale",
+   "source": "FIFA",
+   "counted": true,
+   "importance": 5,
+   "homeDelta": 1.08,
+   "awayDelta": -1.08,
+   "homeName": "USA",
+   "awayName": "Jamaica",
+   "fifaId": "8b2r1x3hjqlwdxpekqq60gkyc"
+  },
   {
    "kickoff": "2026-12-09T23:00:00Z",
    "date": "2026-12-09",
@@ -14011,39 +14033,6 @@
  ],
  "fixtures": [
   {
-   "kickoff": "2026-12-13T20:30:00Z",
-   "date": "2026-12-13",
-   "home": "USA",
-   "away": "JAM",
-   "homeScore": null,
-   "awayScore": null,
-   "homePens": null,
-   "awayPens": null,
-   "status": 1,
-   "competition": "Friendlies",
-   "stage": "Friendlies 1",
-   "city": "Fort Lauderdale",
-   "source": "FIFA",
-   "importance": 5,
-   "knockout": false,
-   "expectedHome": 0.785,
-   "prediction": {
-    "home": {
-     "win": 1.08,
-     "draw": -1.42,
-     "loss": -3.92
-    },
-    "away": {
-     "loss": -1.08,
-     "draw": 1.42,
-     "win": 3.92
-    }
-   },
-   "homeName": "USA",
-   "awayName": "Jamaica",
-   "fifaId": "8b2r1x3hjqlwdxpekqq60gkyc"
-  },
-  {
    "date": "2027-03-24",
    "kickoff": "2027-03-24T12:00:00Z",
    "home": "GAB",
@@ -15124,17 +15113,17 @@
    "source": "FIFA",
    "importance": 25,
    "knockout": false,
-   "expectedHome": 0.49,
+   "expectedHome": 0.491,
    "prediction": {
     "home": {
-     "win": 12.74,
-     "draw": 0.24,
-     "loss": -12.26
+     "win": 12.72,
+     "draw": 0.22,
+     "loss": -12.28
     },
     "away": {
-     "loss": -12.74,
-     "draw": -0.24,
-     "win": 12.26
+     "loss": -12.72,
+     "draw": -0.22,
+     "win": 12.28
     }
    },
    "homeName": "USA",
@@ -16556,8 +16545,8 @@
    "name": "Friendlies",
    "group": "Global",
    "weight": "I=10 · 5 outside windows",
-   "results": 118,
-   "fixtures": 1
+   "results": 119,
+   "fixtures": 0
   },
   {
    "name": "FIFA Series™",
